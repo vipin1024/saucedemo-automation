@@ -1,0 +1,48 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.masinai</groupId>
+    <artifactId>masinai-automation</artifactId>
+    <version>1.0-SNAPSHOT</version>
+    <packaging>jar</packaging>
+
+    <dependencies>
+        <!-- Selenium: Core library for automating browsers like Chrome. It lets you control web elements (click, type, etc.). Without it, no automation! -->
+        <dependency>
+    <groupId>org.seleniumhq.selenium</groupId>
+    <artifactId>selenium-java</artifactId>
+    <version>4.28.0</version> <!-- or check latest on mvnrepository.com -->
+</dependency>
+
+        <!-- TestNG: Testing framework. Better than JUnit for automation—supports annotations (@Test), parameters, groups, and reports. Use: Organize tests, run in parallel, assert results. -->
+        <dependency>
+            <groupId>org.testng</groupId>
+            <artifactId>testng</artifactId>
+            <version>7.9.0</version>
+            <scope>test</scope> <!-- This means it's only for tests, not main code. -->
+        </dependency>
+
+        <!-- WebDriverManager: Automatically downloads and sets up browser drivers (e.g., chromedriver.exe). No manual downloads! Use: Handles browser versions for you. -->
+        <dependency>
+            <groupId>io.github.bonigarcia</groupId>
+            <artifactId>webdrivermanager</artifactId>
+            <version>5.6.2</version>
+        </dependency>
+
+        <!-- Apache POI: For reading/writing Excel files. Use: Data-driven testing (e.g., read test data from spreadsheets). We'll add if needed later. -->
+        <dependency>
+            <groupId>org.apache.poi</groupId>
+            <artifactId>poi-ooxml</artifactId>
+            <version>5.2.5</version>
+        </dependency>
+
+        <!-- ExtentReports: Fancy HTML reports with screenshots, logs, and charts. Better than default TestNG reports. Use: Visualize test results professionally. -->
+        <dependency>
+            <groupId>com.aventstack</groupId>
+            <artifactId>extentreports</artifactId>
+            <version>5.1.1</version>
+        </dependency>
+    </dependencies>
+</project>
