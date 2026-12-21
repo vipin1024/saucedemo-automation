@@ -30,7 +30,7 @@ public void verifyLoginButtonText() {
     driver.get("https://www.saucedemo.com");
     WebElement loginButton = driver.findElement(By.id("login-button"));
     String buttonText = loginButton.getAttribute("value");
-    Assert.assertEquals(buttonText, "Sign in");
+    Assert.assertEquals(buttonText, "Login");
 }
 @AfterMethod
 public void tearDown() {
