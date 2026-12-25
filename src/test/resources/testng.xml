@@ -12,7 +12,7 @@
 </classes>
 </test>
 
-<test name = "Execution contro tests">
+<test name = "Execution control tests">
 <classes>
 <class name = "tests.ExecutionControlTest"/>
 </classes>
