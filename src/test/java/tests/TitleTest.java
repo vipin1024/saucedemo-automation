@@ -11,28 +11,28 @@ import org.testng.annotations.Test;
 
 public class TitleTest {
 WebDriver driver;
-@BeforeMethod
+@BeforeMethod (alwaysRun = true)
 public void setup() {
 	driver = new ChromeDriver();
 	driver.manage().window().maximize();
 }
-@Test
+@Test (groups = "smoke")
 public void verifyHomepageTitle() {
 	driver.get("https://www.saucedemo.com/");
 	String Title = driver.getTitle();
 	System.out.println("title is: "+Title);
-	Assert.assertTrue(Title.contains("Swag Labs"), "Unexpected Title: "+Title);
+	Assert.assertTrue(Title.contains("Swag Labs"), "Unexpected Title "+Title);
 	}
 
 
-@Test
+@Test(groups = {"smoke", "regression"})
 public void verifyLoginButtonText() {
     driver.get("https://www.saucedemo.com");
     WebElement loginButton = driver.findElement(By.id("login-button"));
-    String buttonText = loginButton.getAttribute("value");
+    String buttonText = loginButton.getDomAttribute("value");
     Assert.assertEquals(buttonText, "Login");
 }
-@AfterMethod
+@AfterMethod (alwaysRun = true)
 public void tearDown() {
 	driver.quit();
 	

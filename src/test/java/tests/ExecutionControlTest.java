@@ -8,11 +8,11 @@ public class ExecutionControlTest {
 public void testC() {
 	System.out.println("Test C");
 }
-@Test
+@Test(groups = {"regression"})
 public void testA() {
 	System.out.println("Test A");
 }
-@Test(invocationCount = 3)
+@Test(groups = {"regression"})
 public void testB() {
 	System.out.println("Test B");
 }
