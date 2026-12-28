@@ -1,0 +1,17 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name = "SauceDemo Suite">
+<parameter name="baseUrl" value="https://www.saucedemo.com"/>
+
+<test name = "hardTest">
+<classes>
+<class name = "tests.AssertionTest"/>
+</classes>
+</test>
+
+<test name = "softTest">
+<classes>
+<class name = "tests.AssertionTest"/>
+</classes>
+</test>
+
+</suite>
